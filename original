@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Ainda dá Tempo | Uma mensagem de esperança</title>
+
+<meta name="description" content="Deus não se atrasa. Ainda há esperança, promessas e motivos para continuar crendo. Uma mensagem para trazer paz ao coração cansado pela espera.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4b1014">
+
+<link rel="canonical" href="https://markondez.github.io/aindadatempo/">
+
+<!-- =====================================
+     METADADOS PARA WHATSAPP E REDES SOCIAIS
+====================================== -->
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ainda dá Tempo">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:title" content="Ainda dá Tempo — Deus não se atrasa">
+<meta property="og:description" content="Deus não se esqueceu de você. Renove sua fé, encontre paz durante a espera e confie: o milagre ainda pode chegar!">
+
+<meta property="og:url" content="https://markondez.github.io/aindadatempo/">
+
+<!-- Imagem principal (tente manter abaixo de 300KB) -->
+<meta property="og:image" content="https://markondez.github.io/aindadatempo/espera.jpg">
+<meta property="og:image:secure_url" content="https://markondez.github.io/aindadatempo/espera.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Ainda dá Tempo — Deus não se atrasa">
+
+<!-- Fallback para crawlers antigos -->
+<link rel="image_src" href="https://markondez.github.io/aindadatempo/espera.jpg">
+
+<!-- Twitter/X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ainda dá Tempo — Deus não se atrasa">
+<meta name="twitter:description" content="Deus não se esqueceu de você. Ainda há esperança.">
+<meta name="twitter:image" content="https://markondez.github.io/aindadatempo/espera.jpg">
+
+<!-- FONTES -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --wine: #4b1014;
+    --wine2: #711b22;
+    --gold: #d8b56d;
+    --cream: #fff9ef;
+    --ink: #39272a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(
+        circle at top,
+        #fffaf1 0,
+        #f4e9dc 52%,
+        #ead8c7 100%
+    );
+
+    color: var(--ink);
+    font-family: 'Montserrat', Arial, sans-serif;
+
+    padding: 88px 18px 76px;
+}
+
+/* =====================================
+   CABEÇALHO FIXO
+====================================== */
+
+header {
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    background: linear-gradient(
+        110deg,
+        #35090d,
+        var(--wine),
+        #6d1b20
+    );
+
+    border-bottom: 2px solid var(--gold);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 18px;
+
+    box-shadow: 0 5px 20px #26090b35;
+}
+
+.header-inner {
+    width: min(920px, 100%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    color: #f8e7c2;
+    text-align: center;
+}
+
+.header-mark {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.header-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+====================================== */
+
+main {
+    width: min(900px, 100%);
+    margin: 24px auto 34px;
+}
+
+.card {
+    background: rgba(255,252,246,0.94);
+
+    border: 1px solid #d8bd8b;
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    box-shadow: 0 18px 55px #5a1b2020;
+}
+
+/* =====================================
+   DESTAQUE PRINCIPAL
+====================================== */
+
+.hero {
+    padding: 48px 9% 35px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #fffaf1,
+        #f7ead9
+    );
+}
+
+.kicker {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #986d37;
+    font-weight: 600;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(58px, 10vw, 92px);
+    line-height: 1.05;
+
+    color: var(--wine2);
+    font-weight: 400;
+
+    margin: 12px 0 6px;
+}
+
+.rule {
+    width: 120px;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+    );
+
+    margin: 20px auto;
+}
+
+.subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 4vw, 29px);
+
+    color: #8a623b;
+    font-style: italic;
+}
+
+/* =====================================
+   TEXTO DA MENSAGEM
+====================================== */
+
+.message {
+    padding: 38px clamp(22px, 7vw, 70px) 48px;
+    text-align: center;
+}
+
+.message p {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(21px, 3vw, 25px);
+    line-height: 1.62;
+
+    margin: 0 auto 22px;
+    max-width: 720px;
+}
+
+.message strong {
+    color: #8d2026;
+    font-weight: 700;
+}
+
+/* =====================================
+   TEXTO EM DESTAQUE
+====================================== */
+
+.highlight {
+    margin: 30px auto;
+    padding: 24px;
+
+    border: 1px solid #d7b36c;
+    border-left: 5px solid #a77a38;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        120deg,
+        #fff5df,
+        #f6e5c7
+    );
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(25px, 4vw, 34px);
+    line-height: 1.35;
+
+    color: #681a20;
+    font-weight: 600;
+}
+
+/* =====================================
+   ASSINATURA
+====================================== */
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+
+    color: #8b5c2d;
+    margin-top: 24px;
+}
+
+.signature small {
+    display: block;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    color: #96764d;
+    margin-bottom: 3px;
+}
+
+/* =====================================
+   RODAPÉ FIXO
+====================================== */
+
+footer {
+    position: fixed;
+    z-index: 10;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 54px;
+
+    background: linear-gradient(
+        110deg,
+        #35090d,
+        var(--wine),
+        #6d1b20
+    );
+
+    border-top: 2px solid var(--gold);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 16px;
+
+    color: #f7e8ca;
+    text-align: center;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+footer span {
+    color: var(--gold);
+    padding: 0 8px;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+====================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 78px 11px 68px;
+    }
+
+    .hero {
+        padding: 38px 18px 28px;
+    }
+
+    .message {
+        padding: 28px 20px 34px;
+    }
+
+    .header-title {
+        font-size: 15px;
+        letter-spacing: 1.4px;
+    }
+
+    footer {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CABEÇALHO -->
+
+<header>
+
+    <div class="header-inner">
+
+        <span class="header-mark">✦</span>
+
+        <div class="header-title">
+            Uma palavra de fé para o seu coração
+        </div>
+
+        <span class="header-mark">✦</span>
+
+    </div>
+
+</header>
+
+
+<!-- CONTEÚDO -->
+
+<main>
+
+    <article class="card">
+
+        <section class="hero">
+
+            <div class="kicker">
+                Esperança • Fé • Confiança
+            </div>
+
+            <h1>Ainda dá tempo</h1>
+
+            <div class="rule"></div>
+
+            <div class="subtitle">
+                Deus não se atrasa. Ele continua cuidando de você.
+            </div>
+
+        </section>
+
+
+        <section class="message">
+
+            <p>
+                Talvez a espera esteja sendo mais longa do que você imaginava.
+                Talvez existam noites em que o coração se cansa,
+                perguntas que parecem não encontrar respostas e sonhos que,
+                aos seus olhos, estão demorando demais para acontecer.
+            </p>
+
+            <p>
+                Mas respire fundo.
+                <strong>
+                    O silêncio de Deus não significa esquecimento,
+                    e a demora não significa abandono.
+                </strong>
+                Mesmo quando você não consegue perceber,
+                Ele continua trabalhando, sustentando seus passos
+                e cuidando de detalhes que seus olhos ainda não alcançam.
+            </p>
+
+
+            <div class="highlight">
+
+                “Ainda dá tempo. O que hoje parece distante
+                não está fora do alcance de Deus.
+                O milagre ainda pode chegar!”
+
+            </div>
+
+
+            <p>
+                Não permita que o cansaço da espera roube a paz
+                que nasce da fé. Você não precisa ter todas as
+                respostas agora. Apenas continue caminhando,
+                um dia de cada vez, confiando naquele que conhece
+                suas lágrimas, suas necessidades e os desejos
+                mais profundos do seu coração.
+            </p>
+
+            <p>
+                Talvez as coisas não aconteçam no tempo que você planejou,
+                mas Deus não perdeu o controle da sua história.
+                <strong>Ele não se esqueceu de você.</strong>
+                Há esperança para hoje, força para continuar
+                e motivos para acreditar no amanhã.
+            </p>
+
+            <p>
+                Entregue a Ele sua ansiedade, descanse o coração
+                e mantenha viva a sua fé. Enquanto você espera,
+                Deus também cuida de você. E quando a resposta chegar,
+                que seu coração esteja em paz para reconhecer
+                o cuidado e a fidelidade do Senhor.
+            </p>
+
+
+            <div class="signature">
+
+                <small>Com carinho e oração</small>
+
+                Pastor Marconde
+
+            </div>
+
+        </section>
+
+    </article>
+
+</main>
+
+
+<!-- RODAPÉ -->
+
+<footer>
+
+    Deus cuida
+    <span>✦</span>
+    Deus sustenta
+    <span>✦</span>
+    Deus não se esqueceu de você
+
+</footer>
+
+</body>
+</html>
